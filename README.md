@@ -1,266 +1,218 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=180&section=header&text=Building%20Intelligent%20AI%20Systems&fontSize=28&fontColor=ffffff&animation=fadeIn" width="100%" />
+</p>
+
 # 👋 Hi, I'm Ashfaq Mohamed
 
-### AI Engineer | Applied AI | Generative AI | Agentic Systems
+### AI Engineer | Applied AI • Generative AI • RAG • Agentic Systems
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=180&section=header&text=Building%20Intelligent%20AI%20Systems&fontSize=28&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,100:2C5364\&height=180\&section=header\&text=Building%20Intelligent%20AI%20Systems\&fontSize=28\&fontColor=ffffff\&animation=fadeIn)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Building+AI-Powered+Applications;LLMs+%7C+RAG+%7C+Agentic+Workflows;LangGraph+%7C+FastAPI+%7C+Python;AI+Automation+%7C+Computer+Vision;Turning+AI+Ideas+Into+Practical+Solutions" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Building+AI-Powered+Applications;LLMs+%7C+RAG+%7C+Agentic+Workflows;LangGraph+%7C+FastAPI+%7C+Python;Intelligent+Automation+%7C+Computer+Vision](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=750\&lines=Building+AI-Powered+Applications;LLMs+%7C+RAG+%7C+Agentic+Workflows;LangGraph+%7C+FastAPI+%7C+Python;Intelligent+Automation+%7C+Computer+Vision)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <a href="https://github.com/Ashfaqmoho">
+    <img src="https://komarev.com/ghpvc/?username=Ashfaqmoho&style=for-the-badge&color=00F7FF" alt="Profile Views" />
+  </a>
+  <a href="https://github.com/Ashfaqmoho?tab=followers">
+    <img src="https://img.shields.io/github/followers/Ashfaqmoho?style=for-the-badge&color=123B50&logo=github" alt="Followers" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Applied%20AI-7C3AED?style=for-the-badge" alt="Applied AI" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Ashfaqmoho&label=PROFILE%20VIEWS&color=00C9A7&style=for-the-badge](https://komarev.com/ghpvc/?username=Ashfaqmoho\&label=PROFILE%20VIEWS\&color=00C9A7\&style=for-the-badge)" alt="Profile Views" />
-&#x20; \<a href="[https://github.com/Ashfaqmoho?tab=followers](https://github.com/Ashfaqmoho?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/Ashfaqmoho?label=FOLLOWERS&style=for-the-badge&color=123B50&logo=github](https://img.shields.io/github/followers/Ashfaqmoho?label=FOLLOWERS\&style=for-the-badge\&color=123B50\&logo=github)" alt="Followers" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Applied%20AI-7C3AED?style=for-the-badge](https://img.shields.io/badge/Focus-Applied%20AI-7C3AED?style=for-the-badge)" alt="Applied AI" />
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/mohomadashfaq/](https://www.linkedin.com/in/mohomadashfaq/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:ashfaqmohamed411\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Ashfaqmoho](https://github.com/Ashfaqmoho)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohomadashfaq/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ashfaqmohamed411@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/Ashfaqmoho">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ## 🧠 About Me
 
-I'm **Ashfaq Mohamed**, an AI Engineer passionate about building practical AI applications, intelligent automation systems, and LLM-powered solutions.
+I'm an **AI Engineer with hands-on experience** building AI-powered applications, LLM integrations, RAG pipelines, agentic workflows, and computer vision systems.
 
-My work focuses on transforming AI capabilities into usable software through agentic architectures, retrieval-augmented generation, intelligent document processing, and computer vision.
+I enjoy turning AI concepts into practical applications — from retrieving relevant information with RAG to orchestrating specialized agents, integrating external services, and deploying backend APIs.
 
-I enjoy working across the AI engineering lifecycle — from designing AI architectures and integrating language models to developing backend APIs, connecting databases, and deploying applications.
+- 🤖 **Generative AI:** LLM-powered applications, RAG pipelines, prompt engineering, and AI agents.
+- 🔎 **Information Retrieval:** Embeddings, semantic search, vector databases, and evidence-grounded responses.
+- 🧩 **Agentic Systems:** LangGraph workflows, specialized agents, tool calling, and human approval mechanisms.
+- 👁️ **Computer Vision:** YOLOv8, OpenCV, object detection, and video analytics.
+- ⚙️ **Backend Development:** Python, FastAPI, Flask, REST APIs, and database integration.
+- 🐳 **Deployment & Automation:** Docker, API integrations, and application monitoring.
+- 🎓 **Education:** BSc (Hons) Computer Science — Software Engineering | First Class | University of Wolverhampton.
 
-**Areas I work with:**
+💬 Ask me about Python, RAG, LangGraph, LLM applications, AI agents, FastAPI, and computer vision.
 
-- 🤖 **Generative AI:** LLM applications, prompt engineering, model integrations and AI workflows.
-- 🔍 **RAG & Information Retrieval:** Embeddings, semantic search, vector databases and grounded responses.
-- 🧩 **Agentic AI:** LangGraph, multi-agent orchestration, tool calling and human-in-the-loop workflows.
-- 👁️ **Computer Vision:** YOLOv8, OpenCV and object detection.
-- ⚙️ **Backend Engineering:** Python, FastAPI, Flask, REST APIs and database integration.
-- 🐳 **Deployment & Automation:** Docker, third-party API integrations and application monitoring.
-
-🎓 **Education:** BSc (Hons) Computer Science – Software Engineering | First Class | University of Wolverhampton.
-
-💬 **Ask me about:** Python, RAG, LangGraph, LLM applications, AI agents, FastAPI and computer vision.
-
----
-
-## 🧠 What I Build
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🤖 Generative AI
-
-- LLM-powered applications
-- Prompt engineering
-- Model integrations
-- AI workflow automation
-- Structured LLM outputs
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🔍 RAG & Information Retrieval
-
-- Document processing
-- Embedding generation
-- Semantic search
-- Vector databases
-- Context-grounded generation
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🧩 Agentic AI
-
-- Multi-agent architectures
-- LangGraph orchestration
-- Intelligent agent routing
-- Tool calling
-- Human-in-the-loop workflows
-
-\</td>
-\<td width="50%" valign="top">
-
-### 👁️ Computer Vision
-
-- YOLO object detection
-- OpenCV image processing
-- Video analytics
-- Model training
-- Detection workflows
-
-\</td>
-\</tr>
-\</table>
-
----
-
-## 🚀 Featured Projects
-
-### 🛍️ ShopEase — Multi-Agent AI Customer Support Platform
-
-An AI-powered customer support platform designed to coordinate specialized agents and manage customer enquiries through intelligent workflows.
-
-**Key Features**
-
-- Multi-agent architecture using LangGraph.
-- Specialized agents for customer support workflows.
-- Retrieval-Augmented Generation (RAG).
-- Intelligent routing and tool integration.
-- Authorization and human approval mechanisms.
-- Structured responses and workflow monitoring.
-
-**Tech Stack:** `Python` `FastAPI` `LangGraph` `Groq` `RAG` `Neon PostgreSQL` `pgvector` `JWT` `Langfuse`
-
----
-
-### 📄 AI CV–JD Matcher — RAG-Powered Application
-
-An intelligent application that analyzes CVs against job descriptions and generates evidence-based matching insights.
-
-**Key Features**
-
-- CV and job description document processing.
-- Embedding generation and semantic retrieval.
-- Skill-gap identification.
-- Evidence-based matching insights.
-- AI-generated resume improvement suggestions.
-
-**Tech Stack:** `Python` `Streamlit` `LangChain` `ChromaDB` `Groq` `PyPDF2`
-
----
-
-### 🚦 AI-Powered Road-Safety Detection
-
-A computer vision solution designed to identify emergency vehicles and road-safety events from video footage.
-
-**Key Features**
-
-- Custom-trained YOLOv8 object detection.
-- Emergency vehicle identification.
-- Video processing using OpenCV.
-- Visual object highlighting.
-- Alert-oriented detection workflows.
-
-**Tech Stack:** `Python` `YOLOv8` `Ultralytics` `OpenCV`
-
----
-
-## 🛠️ Technical Skills
-
-### 💻 Programming & Backend
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,cpp,js,html,css,fastapi,flask](https://skillicons.dev/icons?i=python,java,cpp,js,html,css,fastapi,flask)" />
-\</p>
-
-### 🧠 Generative AI & Agentic Systems
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow](https://skillicons.dev/icons?i=pytorch,tensorflow)" />
-&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LLM_Applications-2563EB?style=for-the-badge](https://img.shields.io/badge/LLM_Applications-2563EB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Groq-F55036?style=for-the-badge](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)" />
-\</p>
-
-### 🗄️ Databases & Vector Search
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql](https://skillicons.dev/icons?i=postgres,mongodb,mysql)" />
-&#x20; \<img src="[https://img.shields.io/badge/pgvector-336791?style=for-the-badge](https://img.shields.io/badge/pgvector-336791?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge)" />
-\</p>
-
-### 👁️ Machine Learning & Computer Vision
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=opencv,sklearn](https://skillicons.dev/icons?i=opencv,sklearn)" />
-&#x20; \<img src="[https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge](https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Ultralytics-111F68?style=for-the-badge](https://img.shields.io/badge/Ultralytics-111F68?style=for-the-badge)" />
-\</p>
-
-### ⚙️ Tools & Deployment
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,vscode,linux,postman](https://skillicons.dev/icons?i=docker,git,github,vscode,linux,postman)" />
-\</p>
-
----
-
-## 📊 GitHub Analytics
-
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Ashfaqmoho&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Ashfaqmoho\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ashfaqmoho&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashfaqmoho\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" />
-\</p>
-
-\<p align="center">
-&#x20; \<img width="65%" src="[https://streak-stats.demolab.com?user=Ashfaqmoho&theme=tokyonight&hide_border=true&background=0D1117&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7](https://streak-stats.demolab.com?user=Ashfaqmoho\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00C9A7\&fire=00C9A7\&currStreakLabel=00C9A7)" alt="GitHub Streak" />
-\</p>
-
----
-
-## 📈 Contribution Activity
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Ashfaqmoho&bg_color=0d1117&color=00c9a7&line=00c9a7&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Ashfaqmoho\&bg_color=0d1117\&color=00c9a7\&line=00c9a7\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="Contribution Activity Graph" />
-\</p>
+📫 **Email:** [ashfaqmohamed411@gmail.com](mailto:ashfaqmohamed411@gmail.com)
 
 ---
 
 ## 🐍 Contribution Snake
 
-\<p align="center">
-&#x20; \<picture>
-&#x20;   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/output/github-contribution-grid-snake-dark.svg)" />
-&#x20;   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/output/github-contribution-grid-snake.svg)" />
-&#x20;   \<img alt="Ashfaq's GitHub Contribution Snake Animation" src="[https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/output/github-contribution-grid-snake-dark.svg)" width="100%" />
-&#x20; \</picture>
-\</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/output/github-contribution-grid-snake-dark.svg" alt="Ashfaq's GitHub Contribution Snake" width="100%" />
+  </picture>
+</p>
 
 ---
 
-## 🏆 GitHub Achievements
+## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/main/trophy.svg](https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/main/trophy.svg)" alt="Ashfaq's GitHub Trophies" width="100%" />
-\</p>
-
-\<p align="center">
-&#x20; \<i>Every contribution is another step forward. 🚀\</i>
-\</p>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ashfaqmoho&bg_color=0d1117&color=00c9a7&line=00c9a7&point=ffffff&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
+</p>
 
 ---
 
-## 🤝 Let's Connect
+## 🚀 Featured Projects
 
-I'm interested in AI engineering, Generative AI, intelligent automation, and building practical software solutions.
+### 🛍️ ShopEase — Multi-Agent AI Customer Support
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/mohomadashfaq/](https://www.linkedin.com/in/mohomadashfaq/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />   \</a>   \<a href="mailto\:ashfaqmohamed411\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Ashfaqmoho](https://github.com/Ashfaqmoho)">     \<img src="[https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+AI-powered customer support platform using specialized agents to manage customer enquiries and order-related workflows.
 
-\<p align="center">
-&#x20; \<b>Thanks for visiting my profile!\</b>
-&#x20; \<br/>
-&#x20; \<i>Turning intelligent ideas into practical AI solutions. 🚀\</i>
-\</p>
+- 🤖 Multi-agent workflows for orders, policies, and refunds.
+- 🔀 LangGraph orchestration and intelligent agent routing.
+- 🔎 RAG-powered responses with human approval and guardrails.
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2C5364,100:0F2027\&height=100\&section=footer)" width="100%" />
-\</p>
+**Tech Stack:** Python • FastAPI • LangGraph • Groq • RAG • PostgreSQL • pgvector • JWT • Langfuse
+
+### 📄 AI CV–JD Matcher
+
+RAG-powered application that matches CVs with job descriptions and identifies skill gaps.
+
+- 📑 CV and job description analysis.
+- 🔎 Semantic search and document retrieval.
+- 🎯 Match scoring and AI-generated improvement suggestions.
+
+**Tech Stack:** Python • Streamlit • LangChain • ChromaDB • Groq • PyPDF2
+
+### 🚦 AI Road-Safety Detection
+
+YOLOv8-based computer vision system for emergency vehicle detection and road monitoring.
+
+- 🚑 Emergency vehicle detection.
+- 🎥 Real-time video processing with OpenCV.
+- 🔔 Visual detection and alert workflows.
+
+**Tech Stack:** Python • YOLOv8 • Ultralytics • OpenCV
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 💻 Programming & Backend Development
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
+
+### 🧠 Generative AI & Agentic Systems
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/AI_Agents-6D28D9?style=for-the-badge" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" alt="Groq" />
+  <img src="https://img.shields.io/badge/Embeddings-2563EB?style=for-the-badge" alt="Embeddings" />
+  <img src="https://img.shields.io/badge/LLMs-0A84FF?style=for-the-badge" alt="LLMs" />
+</p>
+
+### 🗄️ Databases & Vector Search
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge" alt="pgvector" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
+
+### 👁️ Machine Learning & Computer Vision
+<p align="center">
+  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+</p>
+
+### ⚙️ Tools & Deployment
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ashfaqmoho&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashfaqmoho&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ashfaqmoho&theme=tokyonight&hide_border=true&background=0D1117&ring=00C9A7&fire=00C9A7&currStreakLabel=00C9A7" alt="GitHub Contribution Streak" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ashfaqmoho/Ashfaqmoho/main/trophy.svg" alt="Ashfaq's GitHub Trophies" width="100%" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  I'm always interested in AI engineering, Generative AI, intelligent automation, and building innovative software solutions.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohomadashfaq/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ashfaqmohamed411@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/Ashfaqmoho">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building practical AI solutions, one project at a time. 🚀</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=100&section=footer" width="100%" />
+</p>
