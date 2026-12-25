@@ -20,14 +20,36 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate contribution snake
-        uses: Platane/snk@v3
+      - name: Get the snake generator
+        uses: actions/checkout@v4
         with:
-          github_user_name: Ashfaqmoho
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          outputs: |
+          repository: Platane/snk
+          ref: v3
+          path: snk
+
+      - name: Generate contribution snake
+        env:
+          INPUT_GITHUB_USER_NAME: Ashfaqmoho
+          INPUT_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_OUTPUTS: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+        run: |
+          cat > limit.cjs <<'EOF'
+          // Keep only the most recent weeks of the contribution calendar
+          const realFetch = globalThis.fetch;
+          globalThis.fetch = async (...args) => {
+            const res = await realFetch(...args);
+            if (!res.ok) return res;
+            const json = await res.json();
+            const cal = json.data?.user?.contributionsCollection?.contributionCalendar;
+            if (cal) cal.weeks = cal.weeks.slice(-Number(process.env.WEEKS_TO_SHOW));
+            return new Response(JSON.stringify(json), { status: 200 });
+          };
+          EOF
+          node -r ./limit.cjs snk/svg-only/dist/index.js
+          test -s dist/github-contribution-grid-snake.svg
+          test -s dist/github-contribution-grid-snake-dark.svg
 
       - name: Publish snake to output branch
         uses: crazy-max/ghaction-github-pages@v4
