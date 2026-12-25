@@ -70,7 +70,7 @@ I enjoy turning AI concepts into practical applications — from retrieving rele
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ashfaqmoho&bg_color=0d1117&color=00c9a7&line=00c9a7&point=ffffff&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Ashfaqmoho&bg_color=0d1117&color=00c9a7&line=00c9a7&point=ffffff&area=true&hide_border=true&v=2"
     width="100%"
     alt="GitHub Contribution Activity"
   />
