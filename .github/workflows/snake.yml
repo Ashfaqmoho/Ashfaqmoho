@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 env:
-  WEEKS_TO_SHOW: "26" # 13 = 3 months, 26 = 6 months, 53 = full year
+  WEEKS_TO_SHOW: "40" # 13 = 3 months, 26 = 6 months, 53 = full year
 
 jobs:
   generate:
