@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/trophy.yml
 
 jobs:
   generate-trophy:
@@ -13,12 +18,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: ryo-ma/github-profile-trophy@master
+      - name: Get the trophy generator
+        uses: actions/checkout@v4
         with:
-          username: Ashfaqmoho
-          output_path: ./trophy.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          theme: tokyonight
+          repository: ryo-ma/github-profile-trophy
+          ref: 43736b50a82fca73c8df1c81abb40aa03519975c
+          path: trophy-tool
+
+      - uses: denoland/setup-deno@v1
+        with:
+          deno-version: v1.x
+
+      - name: Generate trophies without the empty ones
+        env:
+          GITHUB_TOKEN1: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # "-?" hides every trophy that has no rank yet
+          sed -i '/new Card(/,/maxColumn/{0,/^    \[\],$/!s/^    \[\],$/    ["-?"],/}' trophy-tool/render_svg.ts
+          grep -q '"-?"' trophy-tool/render_svg.ts
+          deno run --allow-net --allow-env --allow-read --allow-write trophy-tool/render_svg.ts Ashfaqmoho ./trophy.svg tokyonight
 
       - name: Commit trophy.svg
         run: |
