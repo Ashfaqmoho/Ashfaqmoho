@@ -175,8 +175,8 @@ YOLOv8-based computer vision system for emergency vehicle detection and road mon
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ashfaqmoho&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashfaqmoho&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Ashfaqmoho&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ashfaqmoho&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&exclude_repo=3d-car-website,my-lodepng&hide=html,css,shaderlab,hlsl" alt="Most Used Languages" />
 </p>
 
 <p align="center">
