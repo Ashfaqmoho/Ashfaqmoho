@@ -21,6 +21,9 @@
 </p>
 
 <p align="center">
+  <a href="https://mohomadashfaq.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Mohomad%20Ashfaq-FF5533?style=for-the-badge" alt="Mohomad Ashfaq portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/mohomadashfaq/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -51,6 +54,8 @@ I enjoy turning AI concepts into practical applications — from retrieving rele
 💬 Ask me about Python, RAG, LangGraph, LLM applications, AI agents, FastAPI, and computer vision.
 
 📫 **Email:** [ashfaqmohamed411@gmail.com](mailto:ashfaqmohamed411@gmail.com)
+
+🌐 **Portfolio:** [Mohomad Ashfaq, AI Engineer](https://mohomadashfaq.netlify.app/)
 
 ---
 
