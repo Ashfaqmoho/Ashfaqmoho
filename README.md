@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=180&section=header&text=Building%20Intelligent%20AI%20Systems&fontSize=28&fontColor=ffffff&animation=fadeIn" width="100%" />
 </p>
 
-# 👋 Hi, I'm Ashfaq Mohamed
+# 👋 Hi, I'm Mohomad Ashfaq
 
 ### AI Engineer | Applied AI • Generative AI • RAG • Agentic Systems
 
